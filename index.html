@@ -4,6 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#10110f">
+    <meta name="description" content="Portfolio of Jaymard T. Licas, a UI/UX designer and frontend developer creating websites, mobile apps, and digital experiences.">
+    <meta name="author" content="Jaymard T. Licas">
+    <link rel="canonical" href="https://prismavl.github.io/Website-Portfolio/">
+    <link rel="icon" href="assets/favicon.png" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/favicon.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Prisma">
+    <meta property="og:title" content="Jaymard T. Licas — UI/UX Designer and Frontend Developer">
+    <meta property="og:description" content="Explore Jaymard's website, mobile app, and video projects.">
+    <meta property="og:url" content="https://prismavl.github.io/Website-Portfolio/">
+    <meta property="og:image" content="https://prismavl.github.io/Website-Portfolio/assets/face/1X1%20PICTURE.jpg">
+    <meta property="og:image:alt" content="Portrait of Jaymard T. Licas">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jaymard T. Licas — UI/UX Designer and Frontend Developer">
+    <meta name="twitter:description" content="Explore Jaymard's website, mobile app, and video projects.">
+    <meta name="twitter:image" content="https://prismavl.github.io/Website-Portfolio/assets/face/1X1%20PICTURE.jpg">
+    <meta name="twitter:image:alt" content="Portrait of Jaymard T. Licas">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jaymard T. Licas",
+        "url": "https://prismavl.github.io/Website-Portfolio/",
+        "image": "https://prismavl.github.io/Website-Portfolio/assets/face/1X1%20PICTURE.jpg",
+        "jobTitle": "UI/UX Designer and Frontend Developer",
+        "description": "UI/UX designer and frontend developer creating websites, mobile apps, and digital experiences.",
+        "email": "janjayjil@gmail.com",
+        "sameAs": [
+            "https://github.com/PrismaVL",
+            "https://www.linkedin.com/in/jaymard-licas-16011b33a/",
+            "https://www.facebook.com/Prismalcs/"
+        ]
+    }
+    </script>
     <title>Prisma — Portfolio</title>
     <link rel="stylesheet" href="css/index.css">
     <script src="js/index.js" defer></script>
@@ -44,7 +81,7 @@
             <a href="#about"><span class="nav-link-content"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>About Me</span></a>
             <a href="#stack"><span class="nav-link-content"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4-8 4-8-4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg>My Stacks</span></a>
             <a href="#projects"><span class="nav-link-content"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h7l2 2h9v10H3z"/></svg>Projects</span></a>
-            <a href="#experience"><span class="nav-link-content"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V5h8v2M3 12h18M10 12v2h4v-2"/></svg>Experiences</span></a>
+            <a href="#experience"><span class="nav-link-content"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V5h8v2M3 12h18M10 12v2h4v-2"/></svg>Project Timeline</span></a>
             <a href="#certifications"><span class="nav-link-content"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="m8.5 13.5-1 7 4.5-2.5 4.5 2.5-1-7"/></svg>Certifications</span></a>
             <a href="#contact"><span class="nav-link-content"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Contacts</span></a>
         </nav>
@@ -195,7 +232,7 @@
                             </div>
                             <div class="project-card__info">
                                 <p class="eyebrow">Website Design</p>
-                                <h3>VitalyTEA!</h3>
+                                <h3>VitalyTea!</h3>
                                 <p>A warm cafe website showcasing services, drinks, and ordering.</p>
                                 <div class="project-card__gallery" aria-label="Explore VitalyTEA pages">
                                     <button class="project-card__thumbnail" type="button" data-preview-image="assets/website%20screenshots/vitalytea/Home%20Page.png" aria-label="Show VitalyTEA homepage" aria-pressed="true">
@@ -432,8 +469,9 @@
         </section>
 
         <section class="content-section experience-section" id="experience" aria-labelledby="experience-title">
-            <h2 class="experience-title" id="experience-title">Experience</h2>
-            <p class="experience-intro">Designing and developing seamless user experiences across intuitive interfaces and frontend architecture.</p>
+            <p class="eyebrow">Selected work over time</p>
+            <h2 class="experience-title" id="experience-title">Project Timeline</h2>
+            <p class="experience-intro">A timeline of projects where I explored product design, frontend development, and practical digital experiences.</p>
             <ol class="experience-timeline">
                 <li class="experience-company">
                     <div class="experience-company__content">
@@ -686,13 +724,34 @@
             </div>
         </section>
 
-        <section class="content-section" id="contact">
+        <section class="content-section contact-section" id="contact" aria-labelledby="contact-title">
             <p class="eyebrow">Let's connect</p>
-            <h2>Contact</h2>
-            <p>Email: <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=janjayjil%40gmail.com" target="_blank" rel="noopener noreferrer">janjayjil@gmail.com</a></p>
-            <p>Facebook: <a href="https://www.facebook.com/Prismalcs/" target="_blank" rel="noopener noreferrer">Jay Licas on Facebook</a></p>
-            <p>GitHub: <a href="https://github.com/PrismaVL" target="_blank" rel="noopener noreferrer">Prisma on GitHub</a></p>
-            <p>LinkedIn: <a href="https://www.linkedin.com/in/jaymard-licas-16011b33a/" target="_blank" rel="noopener noreferrer">Jaymard Licas</a></p>
+            <div class="contact-section__layout">
+                <div class="contact-section__intro">
+                    <h2 id="contact-title">Have a product, website, or video idea? Let’s talk.</h2>
+                    <p>I’m open to freelance work, collaborations, and opportunities where thoughtful design can make a useful idea clearer and more engaging.</p>
+                    <a class="contact-section__primary" href="mailto:janjayjil@gmail.com">Email me</a>
+                </div>
+                <div class="contact-section__details">
+                    <div class="contact-section__detail">
+                        <span class="contact-section__label">Location / time zone</span>
+                        <strong>Manila / GMT+8</strong>
+                    </div>
+                    <div class="contact-section__detail">
+                        <span class="contact-section__label">Résumé</span>
+                        <a href="resume.html">View my résumé</a>
+                    </div>
+                    <div class="contact-section__detail">
+                        <span class="contact-section__label">Find me online</span>
+                        <div class="contact-section__links">
+                            <a href="mailto:janjayjil@gmail.com">Email</a>
+                            <a href="https://www.linkedin.com/in/jaymard-licas-16011b33a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                            <a href="https://github.com/PrismaVL" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="https://www.facebook.com/Prismalcs/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
